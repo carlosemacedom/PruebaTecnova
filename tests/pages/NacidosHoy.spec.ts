@@ -1,3 +1,4 @@
+//Listo
 import { test, expect } from '@playwright/test';
 
 test('Seleccionar persona 3 por <h3> y tomar screenshot', async ({ page }) => {

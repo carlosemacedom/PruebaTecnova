@@ -1,3 +1,4 @@
+//Listo
 import { test, expect } from '@playwright/test';
 
 test('Cumple el flujo solicitado sin aplicar filtros de fecha', async ({ page }) => {
